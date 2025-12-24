@@ -1,0 +1,12 @@
+{
+  "POST": {
+    "task": "Learn AWS"
+  },
+  "PUT": {
+    "taskId": "id",
+    "status": "completed"
+  },
+  "DELETE": {
+    "taskId": "id"
+  }
+}
